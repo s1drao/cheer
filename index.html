@@ -51,8 +51,8 @@
       "description": "Cheerclub allows for friends and family to record virtual cheers for someone who has an upcoming running race or is simply long distance training."
     }
     </script>
-    <script type="module" crossorigin src="/assets/index-Bynrf86I.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DdVCr-zQ.css">
+    <script type="module" crossorigin src="/assets/index-CNF48hnC.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Bf1dC2kL.css">
   </head>
   <body>
     <div id="site">
@@ -125,24 +125,29 @@
       <section class="scene route" data-scene="route">
         <div class="pin">
           <div class="route-hud">
-            <p class="route-label">Mile</p>
-            <p class="route-mile" data-mile>0.0</p>
-            <p class="route-of">of 13.1 &middot; Half marathon</p>
-            <p class="route-desc">Cheerclub lets you collect virtual cheers from your friends and families for your race and long runs.</p>
+            <p class="route-status">Mile <b data-mile>0.0</b> of 13.1 &middot; Half marathon</p>
+            <h2 class="route-desc">Cheerclub lets you collect virtual cheers from your friends and families for your race and long runs.</h2>
           </div>
           <p class="route-hint"><span>Scroll to run</span><i aria-hidden="true"></i></p>
           <svg class="route-svg" aria-hidden="true">
+            <defs>
+              <pattern id="route-checker" width="12" height="12" patternUnits="userSpaceOnUse">
+                <rect width="12" height="12" fill="#fff" />
+                <rect width="6" height="6" fill="#000" />
+                <rect x="6" y="6" width="6" height="6" fill="#000" />
+              </pattern>
+            </defs>
             <path class="route-track" />
             <path class="route-lane" />
             <path class="route-done" />
+            <g class="route-flagline"><circle class="route-ripple" r="22" /><rect class="route-flag" x="-9" width="18" rx="3" fill="url(#route-checker)" /></g>
             <g class="route-runner"><circle class="route-glow" r="26" /><circle r="9" /></g>
           </svg>
           <div class="route-cheers"></div>
-          <div class="route-finish">
-            <p class="route-finish-big">Finish.</p>
-            <p>13.1 miles. 5 cheers. Not one mile alone.</p>
+          <div class="route-goal">
+            <div class="confetti" aria-hidden="true"></div>
+            <span class="rc-pill goal-pill"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M2.8 1.5h7.4l-1.6 2.6 1.6 2.6H2.8z" fill="currentColor"/></svg><span data-goal>Finish &middot; 13.1</span></span>
           </div>
-          <div class="confetti" aria-hidden="true"></div>
         </div>
       </section>
 
