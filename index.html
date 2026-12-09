@@ -51,11 +51,12 @@
       "description": "Cheerclub allows for friends and family to record virtual cheers for someone who has an upcoming running race or is simply long distance training."
     }
     </script>
-    <script type="module" crossorigin src="/assets/index-Cl1kjQdh.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-M27Q3Ise.css">
+    <script type="module" crossorigin src="/assets/index-Bynrf86I.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DdVCr-zQ.css">
   </head>
   <body>
-    <div id="site" class="film">
+    <div id="site">
+    <section class="film" id="top">
       <video
         class="film-video"
         id="hero-video"
@@ -95,6 +96,7 @@
         })();
       </script>
       <div class="film-veil" aria-hidden="true"></div>
+      <div class="film-dim" aria-hidden="true"></div>
 
       <div class="film-stage">
         <header class="film-brand">
@@ -105,12 +107,140 @@
         <p class="film-soon">Coming soon to the App Store</p>
       </div>
 
-      <footer class="film-legal">
-        <a href="mailto:support@cheerclub.app">Support</a>
-        <a href="/privacy.html">Privacy</a>
-        <a href="/terms.html">Terms</a>
-        <a href="/data-deletion.html">Data</a>
-      </footer>
+      <a class="film-next" href="#about" aria-label="Scroll to learn about the app">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+          <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+    </section>
+
+    <div class="about" id="about">
+      <header class="bar">
+        <a class="bar-logo" href="#top">Cheerclub</a>
+        <span class="bar-soon"><svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>Coming soon to the App Store</span>
+        <span class="bar-progress" aria-hidden="true"><i></i></span>
+      </header>
+
+      <!-- 3 · Scroll to run -->
+      <section class="scene route" data-scene="route">
+        <div class="pin">
+          <div class="route-hud">
+            <p class="route-label">Mile</p>
+            <p class="route-mile" data-mile>0.0</p>
+            <p class="route-of">of 13.1 &middot; Half marathon</p>
+            <p class="route-desc">Cheerclub lets you collect virtual cheers from your friends and families for your race and long runs.</p>
+          </div>
+          <p class="route-hint"><span>Scroll to run</span><i aria-hidden="true"></i></p>
+          <svg class="route-svg" aria-hidden="true">
+            <path class="route-track" />
+            <path class="route-lane" />
+            <path class="route-done" />
+            <g class="route-runner"><circle class="route-glow" r="26" /><circle r="9" /></g>
+          </svg>
+          <div class="route-cheers"></div>
+          <div class="route-finish">
+            <p class="route-finish-big">Finish.</p>
+            <p>13.1 miles. 5 cheers. Not one mile alone.</p>
+          </div>
+          <div class="confetti" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- 4 · The app, step by step -->
+      <section class="scene product" data-scene="product" id="how-it-works">
+        <div class="pin">
+          <p class="product-bignum" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span></p>
+          <div class="product-copy">
+            <p class="kicker">How it works</p>
+            <div class="product-steps">
+              <article class="pstep">
+                <h3>Plan your run.</h3>
+                <p>Add your race or long run with its date, distance and a theme. Every run gets its own CHEERVITE link, ready to text, post or drop in the group chat.</p>
+              </article>
+              <article class="pstep">
+                <h3>Collect cheers from friends.</h3>
+                <p>Friends open your link and record a voice cheer right in their browser. No app, no account. Each one lands on a mile, and you choose where you'll need it most.</p>
+              </article>
+              <article class="pstep">
+                <h3>Run. Unlock by the mile.</h3>
+                <p>Headphones in, hit start. Every cheer stays sealed until you reach its mile. The screen shows whose voice is next and how far away it is.</p>
+              </article>
+              <article class="pstep">
+                <h3>Relive it. Share it.</h3>
+                <p>Replay every cheer, see the lift each one gave your pace, and share a recap to your story, so your crowd knows they got you there.</p>
+              </article>
+            </div>
+            <ol class="product-dots" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>
+          </div>
+          <div class="product-phone">
+            <div class="phone">
+              <div class="screen">
+                <img src="/app/home.jpg" alt="Cheerclub home screen listing upcoming runs" width="600" height="1304" />
+                <img src="/app/collection.jpg" alt="A run page with cheers from friends placed along the route" width="600" height="1304" />
+                <img src="/app/run.jpg" alt="The live run screen showing the next cheer unlocking in half a mile" width="600" height="1304" />
+                <img src="/app/share.jpg" alt="Sharing a run recap card that counts the cheers received" width="600" height="1304" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 · Training + race day: one continuous panel -->
+      <section class="why">
+        <div class="why-panel">
+          <article class="why-item why-train">
+            <div class="why-copy">
+              <p class="why-num">01 / 02</p>
+              <h3>Training, but never alone.</h3>
+              <p>Long runs get lonely. Cheerclub spreads your friends' cheers across the miles, so there's always a familiar voice up ahead to run toward, right when your legs start asking questions. Afterwards, see how your pace answered every cheer.</p>
+            </div>
+            <div class="why-art pace" aria-hidden="true">
+              <svg viewBox="0 0 400 260" preserveAspectRatio="none">
+                <path class="pace-line" pathLength="1" d="M0 190 C 40 192, 60 196, 90 200 S 120 120, 135 110 S 170 160, 200 175 S 235 196, 255 200 S 280 95, 300 85 S 345 140, 400 150" />
+              </svg>
+              <i style="left:33%;top:38%">cheer · Mom</i>
+              <i style="left:74%;top:28%">cheer · Coach</i>
+              <b>pace</b>
+            </div>
+          </article>
+
+          <article class="why-item why-race">
+            <div class="why-copy">
+              <p class="why-num">02 / 02</p>
+              <h3>Race day, with your whole crowd.</h3>
+              <p>Your people can't stand at every mile, but their voices can. Friends anywhere in the world record cheers before the gun, and each one plays at the mile it's set for, so the hardest stretch comes with someone in your corner. Cross the line and every cheer is saved for you to relive.</p>
+            </div>
+            <div class="why-art race" aria-hidden="true">
+              <p>26.2</p>
+              <div class="checker"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6 · Marquee of cheers -->
+      <section class="marquee" aria-hidden="true">
+        <div class="marquee-row" data-marquee="1"><span>You've got this &#x2726; Mile 20 is yours &#x2726; Go go go &#x2726; Proud of you &#x2726; Legs are lying &#x2726; Bring it home &#x2726; </span></div>
+        <div class="marquee-row" data-marquee="-1"><span>Every mile has a voice &#x2726; Nobody runs alone &#x2726; Hear them at mile 13 &#x2726; Cheer from Mom &#x2726; </span></div>
+      </section>
+
+      <!-- 7 · Finale -->
+      <section class="finale">
+        <img class="finale-icon" src="/app-icon.png" alt="" width="360" height="360" loading="lazy" />
+        <p class="finale-lede">Cheerclub allows for friends and family to record virtual cheers for someone who has an upcoming running race or is simply long distance training.</p>
+        <h2 class="finale-word" data-letters>CHEERCLUB</h2>
+        <p class="finale-soon">
+          <svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+          <span><small>Coming soon to the</small>App Store</span>
+        </p>
+        <footer class="legal">
+          <a href="mailto:support@cheerclub.app">Support</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="/terms.html">Terms</a>
+          <a href="/data-deletion.html">Data</a>
+        </footer>
+      </section>
+    </div>
     </div>
 
     <!-- Cheer recorder mount (share-token flow) -->
