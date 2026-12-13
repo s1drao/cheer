@@ -51,12 +51,12 @@
       "description": "Cheerclub allows for friends and family to record virtual cheers for someone who has an upcoming running race or is simply long distance training."
     }
     </script>
-    <script type="module" crossorigin src="/assets/index-CFmauewv.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BfKSTUgT.css">
+    <script type="module" crossorigin src="/assets/index-Bs2rJATm.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Dy_44WtY.css">
   </head>
-  <body>
+  <body id="top">
     <div id="site">
-    <section class="film" id="top">
+    <section class="film">
       <video
         class="film-video"
         id="hero-video"
@@ -104,7 +104,22 @@
           <p>virtual cheers for your run</p>
         </header>
 
-        <p class="film-soon">Coming soon to the App Store</p>
+        <div class="waitlist">
+          <p class="film-soon">Releasing on 2/6</p>
+          <form id="waitlist" method="post" aria-label="Join the waitlist" aria-describedby="waitlist-consent">
+            <div class="waitlist-fields">
+              <input name="name" aria-label="Your name" placeholder="Your name" autocomplete="name" maxlength="80" required />
+              <input name="phone" type="tel" aria-label="Mobile number" placeholder="Mobile number" autocomplete="tel" maxlength="32" required />
+              <button type="submit" disabled>Join waitlist</button>
+            </div>
+            <p id="waitlist-consent">
+              By joining, you agree to the <a href="/terms.html#waitlist" target="_blank" rel="noopener">Terms</a>
+              and one launch text from Cheerclub. <strong>No spam.</strong>
+              Msg &amp; data rates may apply. <a href="/privacy.html#waitlist" target="_blank" rel="noopener">Privacy Policy</a>
+            </p>
+          </form>
+          <p id="waitlist-status" role="status"></p>
+        </div>
       </div>
 
       <a class="film-next" href="#about" aria-label="Scroll to learn about the app">
@@ -117,7 +132,7 @@
     <div class="about" id="about">
       <header class="bar">
         <a class="bar-logo" href="#top">Cheerclub</a>
-        <span class="bar-soon"><svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>Coming soon to the App Store</span>
+        <a class="bar-soon" href="#top"><svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>Releasing on 2/6</a>
       </header>
 
       <!-- 3 · Scroll to run -->
@@ -226,10 +241,10 @@
         <img class="finale-icon" src="/app-icon.png" alt="" width="360" height="360" loading="lazy" />
         <p class="finale-lede">virtual cheers for your run</p>
         <h2 class="finale-word" data-letters>CHEERCLUB</h2>
-        <p class="finale-soon">
+        <a class="finale-soon" href="#top">
           <svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-          <span><small>Coming soon to the</small>App Store</span>
-        </p>
+          <span><small>Releasing on 2/6</small>Join waitlist</span>
+        </a>
         <p class="finale-contact">
           <a id="contact-link" href="mailto:info@cheerclub.app">Contact us</a>
           <span id="contact-email" hidden>info@cheerclub.app</span>
