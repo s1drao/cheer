@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <title>Cheerclub Support</title>
+  <meta name="description" content="Contact Cheerclub support for help with runs, voice cheers, text alerts, or your account." />
+  <link rel="canonical" href="https://cheerclub.app/support/" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/legal.css" />
+  <style>
+    #email { color: #fbe74d; overflow-wrap: anywhere; }
+    #copy[hidden] { display: none; }
+    #copy { background: transparent; font-family: inherit; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav class="legal-nav">
+    <a class="legal-brand" href="/">Cheerclub</a>
+    <a class="legal-back" href="/">Home</a>
+  </nav>
+
+  <main>
+    <h1>Cheerclub Support</h1>
+    <p class="intro">Need help with a run, a cheer, or your account? Email us and tell us what happened.</p>
+
+    <div class="request">
+      <a id="email" href="mailto:support@cheerclub.app">support@cheerclub.app</a>
+      <p>If something isn’t working, include your device, the app or browser you’re using, and any error message. Please don’t send passwords or verification codes.</p>
+      <button class="button" id="copy" type="button" aria-live="polite" hidden>Copy email address</button>
+    </div>
+
+    <h2>Common questions</h2>
+    <h3>Why can’t I record a cheer?</h3>
+    <p>Open the runner’s link in Safari or Chrome. Allow microphone access for cheerclub.app in your browser’s site settings, then reload the page and try recording again.</p>
+
+    <h3>How do I stop text alerts?</h3>
+    <p>Reply <strong>STOP</strong> to a Cheerclub text to unsubscribe. To leave the launch waitlist before you receive a text, email us at the address above.</p>
+
+    <h3>How do I delete my account?</h3>
+    <p>Open your profile in the app and tap <strong>Delete account</strong>. You can also <a href="/data-deletion.html">request data deletion by email</a>.</p>
+
+    <footer>
+      <a href="/privacy.html">Privacy Policy</a> ·
+      <a href="/terms.html">Terms of Service</a> ·
+      <a href="/">Cheerclub home</a>
+    </footer>
+  </main>
+
+  <script>
+    const email = document.getElementById("email");
+    const copy = document.getElementById("copy");
+    copy.hidden = false;
+    copy.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(email.textContent);
+        copy.textContent = "Email copied!";
+      } catch {
+        window.getSelection()?.selectAllChildren(email);
+        copy.textContent = "Copy manually";
+      }
+    });
+  </script>
+</body>
+</html>
