@@ -51,8 +51,8 @@
       "description": "Cheerclub allows for friends and family to record virtual cheers for someone who has an upcoming running race or is simply long distance training."
     }
     </script>
-    <script type="module" crossorigin src="/assets/index-CNmBcQhS.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-VJLT74_a.css">
+    <script type="module" crossorigin src="/assets/index-Ohde-6Mg.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DVeaA88a.css">
   </head>
   <body id="top">
     <div id="site">
@@ -254,7 +254,11 @@
           <span id="contact-copied" hidden>copied to clipboard</span>
         </p>
         <footer class="legal">
-          <a href="mailto:support@cheerclub.app">Support</a>
+          <a id="support-link" href="mailto:support@cheerclub.app" aria-controls="support-details" aria-expanded="false">Support</a>
+          <div id="support-details" hidden>
+            <a id="support-email"></a>
+            <button type="button" aria-live="polite">Copy</button>
+          </div>
           <a href="/privacy.html">Privacy</a>
           <a href="/terms.html">Terms</a>
           <a href="/data-deletion.html">Data</a>
