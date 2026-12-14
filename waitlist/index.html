@@ -6,12 +6,13 @@
     <meta name="robots" content="noindex, nofollow, noarchive" />
     <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#000000" />
-    <title>Launch waitlist · Cheerclub</title>
+    <title>Waitlist &amp; traffic · Cheerclub</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/legal.css" />
-    <script type="module" crossorigin src="/assets/index-Byemo7kJ.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/config-DXWgKDpi.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CkM37CUZ.css">
+    <script type="module" crossorigin src="/assets/index-CgSednUO.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="/assets/config-DeIyhTWR.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CEszLeor.css">
   </head>
   <body>
     <header>
@@ -21,40 +22,81 @@
     <main>
       <form id="login" method="post">
         <div class="eyebrow">Private dashboard</div>
-        <h1>Launch waitlist</h1>
+        <h1>Waitlist &amp; traffic</h1>
         <label for="password">Dashboard password</label>
         <input id="password" type="password" autocomplete="current-password" required maxlength="72" />
-        <button id="unlock" type="submit" disabled>View waitlist</button>
+        <button id="unlock" type="submit" disabled>View dashboard</button>
         <noscript>Enable JavaScript to view the waitlist.</noscript>
       </form>
       <p id="message" role="status"></p>
       <section id="dashboard" hidden>
         <div class="heading">
           <div>
-            <h1>Launch waitlist</h1>
+            <h1>Website dashboard</h1>
             <div id="updated"></div>
           </div>
           <button id="refresh">Refresh</button>
         </div>
-        <dl>
-          <div><dt>Total signups</dt><dd id="total"></dd></div>
-          <div><dt>Last 24 hours</dt><dd id="day"></dd></div>
-          <div><dt>Last 7 days</dt><dd id="week"></dd></div>
-        </dl>
-        <div class="filters">
-          <input id="search" type="search" autocomplete="off" placeholder="Search name or phone" aria-label="Search name or phone" />
-          <select id="sort" aria-label="Sort signups">
-            <option value="newest">Newest first</option>
-            <option value="oldest">Oldest first</option>
-            <option value="name">Name A–Z</option>
-          </select>
+        <div role="tablist" aria-label="Website dashboard">
+          <button role="tab" id="waitlist-tab" aria-selected="true" aria-controls="waitlist-panel">Waitlist</button>
+          <button role="tab" id="traffic-tab" aria-selected="false" aria-controls="traffic-panel" tabindex="-1">Traffic</button>
         </div>
-        <p id="count" role="status"></p>
-        <table aria-label="Waitlist signups">
-          <thead><tr><th>Name</th><th>Mobile number</th><th>Signed up</th></tr></thead>
-          <tbody id="contacts"></tbody>
-        </table>
-        <p class="note">One launch text only. These signups don’t include consent for recurring messages.</p>
+        <section role="tabpanel" id="waitlist-panel" aria-labelledby="waitlist-tab">
+          <dl>
+            <div><dt>Total signups</dt><dd id="total"></dd></div>
+            <div><dt>Last 24 hours</dt><dd id="day"></dd></div>
+            <div><dt>Last 7 days</dt><dd id="week"></dd></div>
+          </dl>
+          <div class="filters">
+            <input id="search" type="search" autocomplete="off" placeholder="Search name or phone" aria-label="Search name or phone" />
+            <select id="sort" aria-label="Sort signups">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </div>
+          <p id="count" role="status"></p>
+          <table aria-label="Waitlist signups">
+            <thead><tr><th>Name</th><th>Mobile number</th><th>Signed up</th></tr></thead>
+            <tbody id="contacts"></tbody>
+          </table>
+          <p class="note">One launch text only. These signups don’t include consent for recurring messages.</p>
+        </section>
+        <section role="tabpanel" id="traffic-panel" aria-labelledby="traffic-tab" hidden>
+          <div class="filters">
+            <label for="period">cheerclub.app · Pacific time</label>
+            <select id="period">
+              <option value="1">Today</option>
+              <option value="7" selected>Last 7 days</option>
+              <option value="30">Last 30 days</option>
+            </select>
+          </div>
+          <dl>
+            <div><dt>Visits</dt><dd id="visits"></dd></div>
+            <div><dt>Page views</dt><dd id="views"></dd></div>
+            <div><dt>Top source</dt><dd id="top-source"></dd></div>
+          </dl>
+          <p id="no-traffic" hidden>No page views recorded for this period.</p>
+          <div class="breakdowns">
+            <section>
+              <h2>Sources <span>Visits</span></h2>
+              <ol id="sources"></ol>
+              <p id="no-visits" hidden>No new visits in this period.</p>
+            </section>
+            <section>
+              <h2>Pages <span>Views</span></h2>
+              <ol id="pages"></ol>
+            </section>
+          </div>
+          <details id="daily">
+            <summary>Daily traffic</summary>
+            <table aria-label="Traffic by day, Pacific time">
+              <thead><tr><th>Date</th><th>Visits</th><th>Page views</th></tr></thead>
+              <tbody id="days"></tbody>
+            </table>
+          </details>
+          <p class="note">Tracking began Dec 14, 2026. Visits start on arrival from another site or after 30 minutes between page loads in a tab. They aren’t unique people. A tagged link’s <code>utm_source</code> takes priority over the referring domain. “Direct / unknown” includes links from apps that don’t share a referrer.</p>
+        </section>
       </section>
     </main>
   </body>

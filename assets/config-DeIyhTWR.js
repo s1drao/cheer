@@ -1,0 +1,1 @@
+const s="https://yertqcvuansfkrlzwbsw.supabase.co",I="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InllcnRxY3Z1YW5zZmtybHp3YnN3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM5MTU0MzMsImV4cCI6MjA5OTQ5MTQzM30.pp9sysIhuT7poQJM4FcRWLNx_wR3IVTUsS1XJFvqszQ";export{I as S,s as a};
